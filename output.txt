@@ -10,1319 +10,1154 @@ Supplier of Puffed Rice initialized with 4 pouches
 Supplier of Spice initialized with 4 pouches
 Supplier of Dried Berries initialized with 4 pouches
 
-[0;92mEnthusiast 2 (Recipe 1/19): Green Tea Leaf, Spice[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 1/19).[0m
-[0;92mEnthusiast 1 (Recipe 1/22): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 1/22).[0m
-[0;92mEnthusiast 3 (Recipe 1/17): White Tea Leaf, Puffed Rice, Spice[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 1/17).[0m
-[0;92mEnthusiast 3 (Recipe 2/17): Oolong, Chamomile, Peppermint Oil, Spice[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 2/17).[0m
-[0;92mEnthusiast 5 (Recipe 1/15): White Tea Leaf, Chamomile, Spice[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 1/15).[0m
-[0;92mEnthusiast 6 (Recipe 1/20): Oolong, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 4 (Recipe 1/19): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 1/19).[0m
-[0;92mEnthusiast 7 (Recipe 1/24): Oolong, Hibiscus[0m
+[0;92mEnthusiast 8 (Recipe 1/15): Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 1/15).[0m
+[0;92mEnthusiast 8 (Recipe 2/15): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 2/15).[0m
+[0;92mEnthusiast 9 (Recipe 1/19): Oolong, Hibiscus[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 1/19).[0m
+[0;92mEnthusiast 2 (Recipe 1/21): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 1/21).[0m
+[0;92mEnthusiast 7 (Recipe 1/24): White Tea Leaf, Chamomile[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 1/24).[0m
-[0;92mEnthusiast 11 (Recipe 1/18): White Tea Leaf, Oolong, Chamomile, Hibiscus, Spice[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 12 (Recipe 1/16): White Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 13 (Recipe 1/23): White Tea Leaf, Hibiscus, Spice[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 1/23).[0m
-[0;92mEnthusiast 14 (Recipe 1/22): Green Tea Leaf, Oolong, Hibiscus[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 1/20).[0m
-[0;92mEnthusiast 8 (Recipe 1/19): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 1/19).[0m
-[0;92mEnthusiast 2 (Recipe 2/19): Oolong, Chamomile, Puffed Rice[0m
-[0;92mEnthusiast 15 (Recipe 1/20): White Tea Leaf, Green Tea Leaf, Spice, Dried Berries[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 1/18).[0m
-[0;92mEnthusiast 16 (Recipe 1/22): White Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Spice[0m
-[0;92mEnthusiast 17 (Recipe 1/20): White Tea Leaf, Green Tea Leaf, Puffed Rice, Spice[0m
-[0;92mEnthusiast 18 (Recipe 1/18): Green Tea Leaf, Oolong, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 4 (Recipe 2/19): White Tea Leaf, Oolong, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 3 (Recipe 3/17): Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;92mEnthusiast 9 (Recipe 1/17): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 10 (Recipe 1/21): White Tea Leaf, Green Tea Leaf, Chamomile, Puffed Rice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 2/19).[0m
-[0;92mEnthusiast 13 (Recipe 2/23): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;92mEnthusiast 1 (Recipe 2/22): White Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 1/22).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 1/20).[0m
-[0;92mEnthusiast 5 (Recipe 2/15): Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 1/18).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 10 (Recipe 1/16): Green Tea Leaf, Oolong, Dried Berries[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 1/16).[0m
+[0;92mEnthusiast 4 (Recipe 1/20): White Tea Leaf, Oolong, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 5 (Recipe 1/23): White Tea Leaf, Oolong, Dried Berries[0m
+[0;92mEnthusiast 6 (Recipe 1/19): White Tea Leaf, Oolong, Chamomile, Hibiscus, Spice[0m
+[0;92mEnthusiast 2 (Recipe 2/21): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Puffed Rice[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 2/21).[0m
+[0;92mEnthusiast 13 (Recipe 1/21): White Tea Leaf, Oolong, Puffed Rice, Spice[0m
+[0;92mEnthusiast 11 (Recipe 1/16): White Tea Leaf, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 3 (Recipe 1/21): White Tea Leaf, Chamomile, Dried Berries[0m
+[0;92mEnthusiast 1 (Recipe 1/17): White Tea Leaf, Peppermint Oil, Hibiscus, Puffed Rice[0m
+[0;92mEnthusiast 17 (Recipe 1/22): Green Tea Leaf, Spice[0m
+[0;92mEnthusiast 18 (Recipe 1/17): Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 12 (Recipe 1/19): Green Tea Leaf, Spice[0m
+[0;92mEnthusiast 10 (Recipe 2/16): Green Tea Leaf, Oolong, Dried Berries[0m
+[0;92mEnthusiast 14 (Recipe 1/18): Green Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 15 (Recipe 1/21): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil[0m
+[0;92mEnthusiast 16 (Recipe 1/19): Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 1/16).[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 1/19).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 2/16).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 1/21).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 1/22).[0m
+[0;92mEnthusiast 9 (Recipe 2/19): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 1/19).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 1/21).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 1/21).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 2/22).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 3/17).[0m
-[0;92mEnthusiast 7 (Recipe 2/24): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 15 (Recipe 2/20): White Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 (Recipe 2/18): Green Tea Leaf, Oolong, Chamomile, Puffed Rice, Spice[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 18 (Recipe 2/18): Green Tea Leaf, Puffed Rice, Spice[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 6 (Recipe 2/20): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 2/15).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 2/18).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 1/22).[0m
-[0;92mEnthusiast 3 (Recipe 4/17): White Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 8 (Recipe 2/19): Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 4/17).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 2/18).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 (Recipe 3/19): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Dried Berries[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 1/20).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 1 (Recipe 3/22): Green Tea Leaf, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 1/23).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 1/17).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 1/20).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 2/19).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 1/18).[0m
+[0;92mEnthusiast 12 (Recipe 2/19): White Tea Leaf, Oolong, Dried Berries[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 10 (Recipe 3/16): Green Tea Leaf, Peppermint Oil, Dried Berries[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 3/16).[0m
+[0;92mEnthusiast 8 (Recipe 3/15): White Tea Leaf, Hibiscus[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 3/15).[0m
+[0;92mEnthusiast 7 (Recipe 2/24): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 (Recipe 2/20): White Tea Leaf, Green Tea Leaf, Chamomile, Dried Berries[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 1/19).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 9 (Recipe 3/19): Green Tea Leaf, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 2/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 2/24).[0m
-[0;92mEnthusiast 17 (Recipe 2/20): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 3/19).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 2/20).[0m
-[0;92mEnthusiast 5 (Recipe 3/15): Oolong, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 (Recipe 3/21): White Tea Leaf, Green Tea Leaf, Chamomile, Dried Berries[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 1/16).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 2/23).[0m
-[0;92mEnthusiast 11 (Recipe 3/18): White Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Spice[0m
-[0;92mEnthusiast 10 (Recipe 2/21): White Tea Leaf, Oolong, Peppermint Oil, Spice[0m
-[0;92mEnthusiast 3 (Recipe 5/17): White Tea Leaf, Green Tea Leaf, Chamomile, Puffed Rice[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 2/19).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 1/21).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 3/21).[0m
+[0;92mEnthusiast 4 (Recipe 3/20): Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 16 (Recipe 2/19): White Tea Leaf, Green Tea Leaf, Hibiscus, Spice[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 3/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 (Recipe 2/23): Green Tea Leaf, Peppermint Oil, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 2/23).[0m
+[0;92mEnthusiast 17 (Recipe 2/22): White Tea Leaf, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 3/19).[0m
+[0;92mEnthusiast 11 (Recipe 2/16): White Tea Leaf, Chamomile, Puffed Rice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 2/16).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 2/22).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 2/19).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 1/17).[0m
+[0;92mEnthusiast 9 (Recipe 4/19): Green Tea Leaf, Oolong, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 4/19).[0m
+[0;92mEnthusiast 13 (Recipe 2/21): White Tea Leaf, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 15 (Recipe 2/21): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Spice[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
 [0;92mEnthusiast 7 (Recipe 3/24): Green Tea Leaf, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 (Recipe 3/18): White Tea Leaf, Oolong, Peppermint Oil, Spice, Dried Berries[0m
-[0;92mEnthusiast 13 (Recipe 3/23): White Tea Leaf, Green Tea Leaf, Chamomile, Puffed Rice, Spice[0m
-[0;92mEnthusiast 16 (Recipe 2/22): White Tea Leaf, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;92mEnthusiast 6 (Recipe 3/20): White Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 2/19).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 (Recipe 4/19): White Tea Leaf, Chamomile, Hibiscus, Spice[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 1/17).[0m
-[0;92mEnthusiast 14 (Recipe 2/22): Oolong, Chamomile, Peppermint Oil, Spice[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 5/17).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 2/19).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 4 (Recipe 3/19): Green Tea Leaf, Oolong, Chamomile, Puffed Rice[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 2/21).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 3/20).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 3/15).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 4/19).[0m
+[0;92mEnthusiast 3 (Recipe 2/21): Oolong, Peppermint Oil, Spice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 2/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 10 (Recipe 4/16): Green Tea Leaf, Chamomile, Puffed Rice, Spice[0m
+[0;92mEnthusiast 17 (Recipe 3/22): Oolong, Chamomile[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 1 (Recipe 2/17): Green Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 14 (Recipe 2/18): Green Tea Leaf, Chamomile, Spice, Dried Berries[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 3/22).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 2/18).[0m
+[0;92mEnthusiast 6 (Recipe 2/19): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 3/24).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 2/20).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 6 (Recipe 4/20): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 9 (Recipe 2/17): White Tea Leaf, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 2/22).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 2/17).[0m
-[0;92mEnthusiast 12 (Recipe 2/16): White Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 3/18).[0m
-[0;92mEnthusiast 16 (Recipe 3/22): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Spice[0m
-[0;92mEnthusiast 2 (Recipe 5/19): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 4/16).[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 8 (Recipe 4/15): White Tea Leaf, Green Tea Leaf, Spice[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 2/17).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 2/21).[0m
+[0;92mEnthusiast 12 (Recipe 3/19): Green Tea Leaf, Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 7 (Recipe 4/24): White Tea Leaf, Oolong, Dried Berries[0m
+[0;92mEnthusiast 17 (Recipe 4/22): Oolong, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 2/21).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 18 (Recipe 2/17): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 2/17).[0m
+[0;92mEnthusiast 2 (Recipe 4/21): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 4/21).[0m
+[0;92mEnthusiast 5 (Recipe 3/23): Oolong, Chamomile[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 3/23).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 4/15).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 (Recipe 3/17): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 3/23).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 2/22).[0m
-[0;92mEnthusiast 7 (Recipe 4/24): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 8 (Recipe 3/19): White Tea Leaf, Peppermint Oil, Hibiscus, Spice[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 10 (Recipe 3/21): White Tea Leaf, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 3/18).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 2/20).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 4/20).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 5/19).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 17 (Recipe 3/20): Green Tea Leaf, Oolong, Hibiscus, Spice, Dried Berries[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 3/22).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 3 (Recipe 6/17): White Tea Leaf, Oolong, Chamomile, Peppermint Oil[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 6/17).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 6 (Recipe 5/20): Oolong, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 2 (Recipe 6/19): Green Tea Leaf, Chamomile, Spice, Dried Berries[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 3/19).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 (Recipe 4/23): White Tea Leaf, Hibiscus, Spice[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 3/19).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 (Recipe 4/18): Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 3/17).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 4/23).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 (Recipe 4/18): White Tea Leaf, Oolong, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 16 (Recipe 4/22): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 14 (Recipe 3/22): Green Tea Leaf, Oolong, Hibiscus, Dried Berries[0m
-[0;92mEnthusiast 5 (Recipe 4/15): Green Tea Leaf, Oolong, Peppermint Oil, Spice[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 2/16).[0m
-[0;92mEnthusiast 4 (Recipe 4/19): White Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 3/20).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 4/19).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 5/20).[0m
-[0;92mEnthusiast 15 (Recipe 3/20): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 3/20).[0m
-[0;92mEnthusiast 13 (Recipe 5/23): White Tea Leaf, Oolong, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 3/21).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 3/22).[0m
-[0;92mEnthusiast 17 (Recipe 4/20): White Tea Leaf, Oolong, Hibiscus, Dried Berries[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 4/20).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 4/18).[0m
-[0;92mEnthusiast 9 (Recipe 4/17): White Tea Leaf, Oolong, Chamomile, Hibiscus, Spice, Dried Berries[0m
-[0;92mEnthusiast 3 (Recipe 7/17): Oolong, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 6/19).[0m
-[0;92mEnthusiast 10 (Recipe 4/21): Oolong, Peppermint Oil, Puffed Rice, Spice[0m
-[0;92mEnthusiast 14 (Recipe 4/22): White Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 8 (Recipe 4/19): Green Tea Leaf, Oolong, Peppermint Oil, Spice, Dried Berries[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 12 (Recipe 3/16): White Tea Leaf, Oolong, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 4/15).[0m
-[0;92mEnthusiast 6 (Recipe 6/20): Green Tea Leaf, Oolong, Chamomile[0m
-[0;92mEnthusiast 15 (Recipe 4/20): White Tea Leaf, Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 4 (Recipe 5/19): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 4/22).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 17 (Recipe 5/20): White Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Spice[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 7/17).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 4/19).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 5/19).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 3/16).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 4/22).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 4/17).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 6/20).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 5/23).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 16 (Recipe 5/22): Green Tea Leaf, Oolong, Peppermint Oil[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 4/20).[0m
-[0;92mEnthusiast 18 (Recipe 5/18): White Tea Leaf, Dried Berries[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 4/21).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 (Recipe 5/15): White Tea Leaf, Green Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 2 (Recipe 7/19): Oolong, Chamomile, Spice, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 4/22).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 4/24).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 5/22).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 5/18).[0m
+[0;92mEnthusiast 4 (Recipe 4/20): White Tea Leaf, Peppermint Oil, Dried Berries[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 4/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 14 (Recipe 3/18): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 16 (Recipe 3/19): Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 10 (Recipe 5/16): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 5/16).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 5/15).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 3/18).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 3/19).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 3/19).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 4/18).[0m
-[0;92mEnthusiast 7 (Recipe 5/24): Green Tea Leaf, Spice[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 5/20).[0m
-[0;92mEnthusiast 6 (Recipe 7/20): Green Tea Leaf, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 2/19).[0m
+[0;92mEnthusiast 11 (Recipe 3/16): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 3/16).[0m
+[0;92mEnthusiast 9 (Recipe 5/19): Oolong, Chamomile, Puffed Rice, Spice[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 12 (Recipe 4/16): Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 3/22).[0m
-[0;92mEnthusiast 4 (Recipe 6/19): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 7/19).[0m
-[0;92mEnthusiast 14 (Recipe 5/22): White Tea Leaf, Peppermint Oil, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 4/16).[0m
-[0;92mEnthusiast 15 (Recipe 5/20): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 7/20).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 8 (Recipe 5/15): White Tea Leaf, Spice[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 5/15).[0m
+[0;92mEnthusiast 18 (Recipe 3/17): White Tea Leaf, Chamomile, Dried Berries[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 14 (Recipe 4/18): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 5/19).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 3/17).[0m
+[0;92mEnthusiast 13 (Recipe 3/21): Green Tea Leaf, Oolong, Chamomile[0m
+[0;92mEnthusiast 2 (Recipe 5/21): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 8 (Recipe 6/15): White Tea Leaf, Peppermint Oil, Dried Berries[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 4/18).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 6/15).[0m
+[0;92mEnthusiast 5 (Recipe 4/23): Green Tea Leaf, Oolong, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 5/21).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 3/21).[0m
+[0;92mEnthusiast 1 (Recipe 3/17): White Tea Leaf, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 7 (Recipe 5/24): Green Tea Leaf, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 3/17).[0m
+[0;92mEnthusiast 6 (Recipe 3/19): Oolong, Chamomile, Peppermint Oil, Spice[0m
+[0;92mEnthusiast 16 (Recipe 4/19): Oolong, Peppermint Oil, Spice[0m
+[0;92mEnthusiast 10 (Recipe 6/16): Oolong, Hibiscus, Puffed Rice, Spice[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 5/24).[0m
-[0;92mEnthusiast 9 (Recipe 5/17): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice[0m
-[0;92mEnthusiast 8 (Recipe 5/19): White Tea Leaf, Oolong, Puffed Rice[0m
-[0;92mEnthusiast 1 (Recipe 4/22): White Tea Leaf, Spice[0m
+[0;92mEnthusiast 14 (Recipe 5/18): White Tea Leaf, Green Tea Leaf, Chamomile, Spice, Dried Berries[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 5/18).[0m
+[0;92mEnthusiast 3 (Recipe 3/21): White Tea Leaf, Dried Berries[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 3/21).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 5/22).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 17 (Recipe 6/20): White Tea Leaf, Chamomile, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 6/16).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 4/19).[0m
+[0;92mEnthusiast 15 (Recipe 3/21): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 3/19).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 3/21).[0m
+[0;92mEnthusiast 8 (Recipe 7/15): White Tea Leaf, Oolong, Peppermint Oil, Puffed Rice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 17 (Recipe 5/22): White Tea Leaf, Green Tea Leaf, Chamomile[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 3 (Recipe 8/17): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 8/17).[0m
-[0;92mEnthusiast 5 (Recipe 6/15): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 5/17).[0m
-[0;92mEnthusiast 16 (Recipe 6/22): White Tea Leaf, Peppermint Oil[0m
-[0;92mEnthusiast 13 (Recipe 6/23): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
-[0;92mEnthusiast 12 (Recipe 5/16): Oolong, Peppermint Oil, Hibiscus[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 4/22).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 6/23).[0m
-[0;92mEnthusiast 10 (Recipe 5/21): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 (Recipe 6/18): White Tea Leaf, Green Tea Leaf, Chamomile[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 5/16).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 6/22).[0m
-[0;92mEnthusiast 13 (Recipe 7/23): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
+[0;92mEnthusiast 1 (Recipe 4/17): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Spice[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 5/22).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 4/23).[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 4/17).[0m
+[0;92mEnthusiast 4 (Recipe 5/20): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 6/15).[0m
-[0;92mEnthusiast 14 (Recipe 6/22): Green Tea Leaf, Oolong, Puffed Rice[0m
-[0;92mEnthusiast 11 (Recipe 5/18): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Hibiscus[0m
-[0;92mEnthusiast 5 (Recipe 7/15): White Tea Leaf, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 7 (Recipe 6/24): White Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Spice[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 2 (Recipe 8/19): Green Tea Leaf, Chamomile, Dried Berries[0m
-[0;92mEnthusiast 3 (Recipe 9/17): Green Tea Leaf, Oolong, Hibiscus, Puffed Rice, Spice[0m
+[0;92mEnthusiast 18 (Recipe 4/17): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 7/15).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 5/20).[0m
+[0;92mEnthusiast 12 (Recipe 4/19): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 4/19).[0m
+[0;92mEnthusiast 16 (Recipe 5/19): White Tea Leaf, Oolong, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 11 (Recipe 4/16): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 4/17).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 5/19).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 5/19).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 6 (Recipe 8/20): Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 6/19).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 5/20).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
+[0;92mEnthusiast 13 (Recipe 4/21): Green Tea Leaf, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 4/16).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 4/21).[0m
+[0;92mEnthusiast 2 (Recipe 6/21): White Tea Leaf, Green Tea Leaf, Hibiscus, Spice[0m
+[0;92mEnthusiast 3 (Recipe 4/21): Oolong, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 15 (Recipe 4/21): Green Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 4/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 9 (Recipe 6/19): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 6/19).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 6/21).[0m
+[0;92mEnthusiast 12 (Recipe 5/19): Oolong, Chamomile, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 4/21).[0m
+[0;92mEnthusiast 14 (Recipe 6/18): White Tea Leaf, Oolong, Spice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 6/18).[0m
+[0;92mEnthusiast 4 (Recipe 6/20): White Tea Leaf, Oolong, Chamomile, Hibiscus, Spice[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 7 (Recipe 6/24): White Tea Leaf, Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 5/19).[0m
+[0;92mEnthusiast 3 (Recipe 5/21): Oolong, Chamomile, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 1 (Recipe 5/17): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 6/20).[0m
+[0;92mEnthusiast 6 (Recipe 4/19): White Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 12 (Recipe 6/19): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 5 (Recipe 5/23): White Tea Leaf, Chamomile, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 10 (Recipe 7/16): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 16 (Recipe 6/19): Green Tea Leaf, Chamomile, Spice, Dried Berries[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 8 (Recipe 8/15): Green Tea Leaf, Peppermint Oil, Puffed Rice, Spice[0m
+[0;92mEnthusiast 9 (Recipe 7/19): Green Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 5/21).[0m
+[0;92mEnthusiast 18 (Recipe 5/17): White Tea Leaf, Green Tea Leaf, Hibiscus[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 6/19).[0m
+[0;92mEnthusiast 15 (Recipe 5/21): Green Tea Leaf, Oolong, Puffed Rice[0m
+[0;92mEnthusiast 17 (Recipe 6/22): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 13 (Recipe 5/21): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 5/23).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 14 (Recipe 7/18): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 7/18).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 5/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 (Recipe 7/20): Oolong, Chamomile, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 5/17).[0m
+[0;92mEnthusiast 3 (Recipe 6/21): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 11 (Recipe 5/16): Green Tea Leaf, Oolong, Puffed Rice, Spice[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 7/16).[0m
+[0;92mEnthusiast 16 (Recipe 7/19): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Puffed Rice, Spice[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 7/20).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 4/19).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 5/17).[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 6/21).[0m
+[0;92mEnthusiast 18 (Recipe 6/17): Green Tea Leaf, Oolong, Puffed Rice, Spice, Dried Berries[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 7/19).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 15 (Recipe 6/21): White Tea Leaf, Oolong, Peppermint Oil[0m
+[0;92mEnthusiast 5 (Recipe 6/23): Green Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Spice[0m
+[0;92mEnthusiast 9 (Recipe 8/19): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 8/19).[0m
+[0;92mEnthusiast 2 (Recipe 7/21): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
+[0;92mEnthusiast 10 (Recipe 8/16): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 5/16).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 8/15).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 6/22).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 6/23).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 (Recipe 5/19): White Tea Leaf, Chamomile, Spice[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 6/21).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 5/21).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 5/19).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 8/16).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 6/17).[0m
+[0;92mEnthusiast 14 (Recipe 8/18): Green Tea Leaf, Oolong, Chamomile, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 3 (Recipe 7/21): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Spice[0m
+[0;92mEnthusiast 9 (Recipe 9/19): Green Tea Leaf, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 7/21).[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 18 (Recipe 7/17): Green Tea Leaf, Peppermint Oil, Spice[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 7/17).[0m
+[0;92mEnthusiast 8 (Recipe 9/15): White Tea Leaf, Oolong, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 1 (Recipe 6/17): Oolong, Chamomile, Spice, Dried Berries[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 6/17).[0m
+[0;92mEnthusiast 5 (Recipe 7/23): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 6 (Recipe 6/19): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 7/19).[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 15 (Recipe 7/21): White Tea Leaf, Green Tea Leaf, Spice[0m
+[0;92mEnthusiast 16 (Recipe 8/19): Green Tea Leaf, Oolong, Spice[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 3 (Recipe 8/21): Oolong, Spice[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 8/21).[0m
+[0;92mEnthusiast 1 (Recipe 7/17): White Tea Leaf, Chamomile, Peppermint Oil[0m
+[0;92mEnthusiast 11 (Recipe 6/16): White Tea Leaf, Peppermint Oil, Puffed Rice[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 7/17).[0m
+[0;92mEnthusiast 4 (Recipe 8/20): Green Tea Leaf, Puffed Rice, Spice[0m
+[0;92mEnthusiast 10 (Recipe 9/16): White Tea Leaf, Green Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 9/16).[0m
+[0;92mEnthusiast 13 (Recipe 6/21): Green Tea Leaf, Oolong, Puffed Rice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 6/19).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 8/20).[0m
+[0;92mEnthusiast 17 (Recipe 7/22): White Tea Leaf, Chamomile, Puffed Rice[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 6/19).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 6/21).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 8/18).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 9/19).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 8/19).[0m
+[0;92mEnthusiast 18 (Recipe 8/17): White Tea Leaf, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 7/21).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 6/16).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 7/21).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 1 (Recipe 8/17): White Tea Leaf, Oolong, Chamomile, Spice[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 7/22).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 6/24).[0m
-[0;92mEnthusiast 9 (Recipe 6/17): White Tea Leaf, Oolong, Puffed Rice[0m
-[0;92mEnthusiast 1 (Recipe 5/22): Oolong, Chamomile, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 7/15).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 (Recipe 6/20): White Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Spice[0m
-[0;92mEnthusiast 12 (Recipe 6/16): White Tea Leaf, Oolong, Chamomile, Hibiscus, Spice[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 8/17).[0m
+[0;92mEnthusiast 3 (Recipe 9/21): Green Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 9/21).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 6/18).[0m
-[0;92mEnthusiast 7 (Recipe 7/24): White Tea Leaf, Dried Berries[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 7/23).[0m
+[0;92mEnthusiast 16 (Recipe 9/19): Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
+[0;92mEnthusiast 11 (Recipe 7/16): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 9/15).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 7 (Recipe 7/24): Oolong, Puffed Rice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 8/17).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 9/19).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 7/16).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 7/24).[0m
-[0;92mEnthusiast 16 (Recipe 7/22): Green Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 6/20).[0m
-[0;92mEnthusiast 4 (Recipe 7/19): Green Tea Leaf, Oolong, Peppermint Oil, Dried Berries[0m
-[0;92mEnthusiast 7 (Recipe 8/24): Green Tea Leaf, Oolong, Hibiscus[0m
-[0;92mEnthusiast 8 (Recipe 6/19): White Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 13 (Recipe 7/21): Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 6/20).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 5/18).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 (Recipe 7/18): Oolong, Chamomile[0m
-[0;92mEnthusiast 15 (Recipe 7/20): White Tea Leaf, Green Tea Leaf, Chamomile, Dried Berries[0m
-[0;92mEnthusiast 5 (Recipe 8/15): White Tea Leaf, Oolong, Chamomile, Puffed Rice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 7/20).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 5/21).[0m
-[0;92mEnthusiast 17 (Recipe 7/20): Green Tea Leaf, Chamomile, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 9/17).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 6/16).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 7/18).[0m
+[0;92mEnthusiast 7 (Recipe 8/24): White Tea Leaf, Spice, Dried Berries[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 7/21).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 8/24).[0m
+[0;92mEnthusiast 10 (Recipe 10/16): White Tea Leaf, Green Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 10/16).[0m
+[0;92mEnthusiast 12 (Recipe 7/19): Green Tea Leaf, Peppermint Oil, Dried Berries[0m
+[0;92mEnthusiast 8 (Recipe 10/15): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
+[0;92mEnthusiast 4 (Recipe 9/20): White Tea Leaf, Hibiscus, Dried Berries[0m
+[0;92mEnthusiast 18 (Recipe 9/17): White Tea Leaf, Chamomile, Hibiscus, Dried Berries[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 2 (Recipe 8/21): Oolong, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 7/19).[0m
+[0;92mEnthusiast 6 (Recipe 7/19): Green Tea Leaf, Oolong, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 9/17).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 8/15).[0m
-[0;92mEnthusiast 11 (Recipe 6/18): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 10 (Recipe 6/21): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 7 (Recipe 9/24): White Tea Leaf, Oolong, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 7/20).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 10/15).[0m
+[0;92mEnthusiast 15 (Recipe 8/21): Green Tea Leaf, Oolong, Puffed Rice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 3 (Recipe 10/21): Green Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 10/21).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 7/19).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 6/21).[0m
-[0;92mEnthusiast 18 (Recipe 8/18): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;92mEnthusiast 3 (Recipe 10/17): Green Tea Leaf, Oolong, Puffed Rice, Spice[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 17 (Recipe 8/20): White Tea Leaf, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 12 (Recipe 7/16): Green Tea Leaf, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 15 (Recipe 8/20): Green Tea Leaf, Oolong, Peppermint Oil, Spice[0m
-[0;92mEnthusiast 10 (Recipe 7/21): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 5 (Recipe 9/15): White Tea Leaf, Green Tea Leaf, Chamomile, Puffed Rice, Spice[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 7/19).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 8/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 17 (Recipe 8/22): White Tea Leaf, Hibiscus[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 6/18).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 14 (Recipe 9/18): White Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 9/18).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 9/20).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 7/22).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 11 (Recipe 7/18): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 8/18).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 8/20).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 8/19).[0m
-[0;92mEnthusiast 4 (Recipe 8/19): Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 8/21).[0m
+[0;92mEnthusiast 15 (Recipe 9/21): White Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 8/22).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 9/21).[0m
+[0;92mEnthusiast 10 (Recipe 11/16): Oolong, Chamomile, Spice, Dried Berries[0m
+[0;92mEnthusiast 9 (Recipe 10/19): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 3 (Recipe 11/21): White Tea Leaf, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 11/16).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 10/19).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 2 (Recipe 9/21): Oolong, Chamomile, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 1 (Recipe 9/17): White Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Spice[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 11/21).[0m
+[0;92mEnthusiast 4 (Recipe 10/20): Green Tea Leaf, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 10/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 9/17).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 15 (Recipe 10/21): White Tea Leaf, Oolong, Peppermint Oil[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 10/21).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 7/21).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 15 (Recipe 9/20): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 8/19).[0m
-[0;92mEnthusiast 16 (Recipe 8/22): White Tea Leaf, Chamomile, Peppermint Oil, Dried Berries[0m
-[0;92mEnthusiast 2 (Recipe 9/19): White Tea Leaf, Green Tea Leaf, Puffed Rice[0m
-[0;92mEnthusiast 10 (Recipe 8/21): Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 6/19).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 9/21).[0m
+[0;92mEnthusiast 5 (Recipe 8/23): Oolong, Peppermint Oil, Puffed Rice, Spice[0m
+[0;92mEnthusiast 18 (Recipe 10/17): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 7 (Recipe 9/24): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 (Recipe 8/19): Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 10/17).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 1 (Recipe 10/17): Oolong, Hibiscus, Puffed Rice, Spice[0m
+[0;92mEnthusiast 3 (Recipe 12/21): White Tea Leaf, Oolong, Puffed Rice[0m
+[0;92mEnthusiast 16 (Recipe 10/19): Green Tea Leaf, Hibiscus[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 4 (Recipe 11/20): White Tea Leaf, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 11 (Recipe 8/16): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
+[0;92mEnthusiast 12 (Recipe 8/19): Green Tea Leaf, Oolong, Puffed Rice[0m
+[0;92mEnthusiast 10 (Recipe 12/16): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 13 (Recipe 8/21): White Tea Leaf, Oolong, Hibiscus, Spice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 12/21).[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 8/19).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 8/23).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 9/24).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 (Recipe 9/18): Oolong, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 4 (Recipe 9/19): Green Tea Leaf, Chamomile, Puffed Rice[0m
+[0;92mEnthusiast 18 (Recipe 11/17): Oolong, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 14 (Recipe 10/18): White Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 9/20).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 6/22).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 8/21).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 8/22).[0m
-[0;92mEnthusiast 7 (Recipe 10/24): White Tea Leaf, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 11/17).[0m
+[0;92mEnthusiast 15 (Recipe 11/21): Oolong, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 8/16).[0m
+[0;92mEnthusiast 8 (Recipe 11/15): Oolong, Chamomile, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 3 (Recipe 13/21): Green Tea Leaf, Oolong, Spice[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 8/19).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 12/16).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 8/20).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 7/16).[0m
-[0;92mEnthusiast 10 (Recipe 9/21): Green Tea Leaf, Oolong, Spice[0m
-[0;92mEnthusiast 16 (Recipe 9/22): White Tea Leaf, Oolong, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 8 (Recipe 7/19): White Tea Leaf, Oolong, Chamomile, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 9/22).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 8/21).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 13/21).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 11/20).[0m
+[0;92mEnthusiast 9 (Recipe 11/19): Oolong, Peppermint Oil[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 11/19).[0m
+[0;92mEnthusiast 17 (Recipe 9/22): Green Tea Leaf, Oolong, Chamomile, Hibiscus[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 9/19).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 11 (Recipe 9/16): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 2 (Recipe 10/21): Green Tea Leaf, Oolong, Chamomile[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 10/21).[0m
+[0;92mEnthusiast 10 (Recipe 13/16): Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 13/16).[0m
+[0;92mEnthusiast 12 (Recipe 9/19): Green Tea Leaf, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 9/22).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 11/21).[0m
+[0;92mEnthusiast 18 (Recipe 12/17): Green Tea Leaf, Peppermint Oil[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 10/19).[0m
+[0;92mEnthusiast 5 (Recipe 9/23): Green Tea Leaf, Puffed Rice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 8/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 9/19).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 6/17).[0m
+[0;92mEnthusiast 9 (Recipe 12/19): White Tea Leaf, Green Tea Leaf, Hibiscus[0m
+[0;92mEnthusiast 4 (Recipe 12/20): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 12/17).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 15 (Recipe 12/21): White Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 12/21).[0m
+[0;92mEnthusiast 12 (Recipe 10/19): Green Tea Leaf, Chamomile, Hibiscus, Spice[0m
+[0;92mEnthusiast 6 (Recipe 9/19): Oolong, Spice[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 10/17).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 10 (Recipe 14/16): White Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 9/19).[0m
-[0;92mEnthusiast 14 (Recipe 7/22): Green Tea Leaf, Peppermint Oil, Puffed Rice, Spice[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 9/23).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 10/19).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 9/19).[0m
+[0;92mEnthusiast 7 (Recipe 10/24): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 9/18).[0m
-[0;92mEnthusiast 12 (Recipe 8/16): Oolong, Chamomile, Spice[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 9/21).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 (Recipe 10/20): White Tea Leaf, Oolong, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 7/19).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 9 (Recipe 7/17): White Tea Leaf, Oolong, Hibiscus, Dried Berries[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 7/17).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 12/20).[0m
+[0;92mEnthusiast 3 (Recipe 14/21): Green Tea Leaf, Oolong, Spice[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 5/22).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 10/18).[0m
+[0;92mEnthusiast 13 (Recipe 9/21): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 17 (Recipe 10/22): Oolong, Chamomile, Hibiscus[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 11/15).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 14/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 12/19).[0m
+[0;92mEnthusiast 5 (Recipe 10/23): Oolong, Peppermint Oil[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 18 (Recipe 13/17): Green Tea Leaf, Chamomile[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 13/17).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 10/23).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 14/16).[0m
+[0;92mEnthusiast 6 (Recipe 10/19): Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 10/19).[0m
+[0;92mEnthusiast 14 (Recipe 11/18): White Tea Leaf, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 11/18).[0m
+[0;92mEnthusiast 15 (Recipe 13/21): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 2 (Recipe 11/21): Oolong, Puffed Rice[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 13/21).[0m
+[0;92mEnthusiast 9 (Recipe 13/19): Green Tea Leaf, Puffed Rice, Spice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 9/15).[0m
+[0;92mEnthusiast 16 (Recipe 11/19): Green Tea Leaf, Hibiscus, Puffed Rice[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 11/21).[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 7/23).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 8/16).[0m
-[0;92mEnthusiast 17 (Recipe 9/20): White Tea Leaf, Green Tea Leaf, Puffed Rice[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 9/21).[0m
+[0;92mEnthusiast 1 (Recipe 11/17): Green Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;92mEnthusiast 10 (Recipe 15/16): White Tea Leaf, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 14 (Recipe 12/18): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 13/19).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 15 (Recipe 14/21): Oolong, Chamomile, Hibiscus, Puffed Rice, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 9/16).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 10/24).[0m
+[0;92mEnthusiast 4 (Recipe 13/20): White Tea Leaf, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 12/18).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 7/18).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 15/16).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 (Recipe 10/22): Oolong, Peppermint Oil[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 10/22).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 9/20).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 11/19).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 10 (Recipe 16/16): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 10/22).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 10/17).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 7/22).[0m
-[0;92mEnthusiast 6 (Recipe 9/20): Oolong, Chamomile[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 9/20).[0m
+[0;92mEnthusiast 6 (Recipe 11/19): Green Tea Leaf, Chamomile, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 18 (Recipe 14/17): White Tea Leaf, Green Tea Leaf, Puffed Rice[0m
+[0;92mEnthusiast 12 (Recipe 11/19): Oolong, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 13/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 (Recipe 10/19): White Tea Leaf, Green Tea Leaf, Chamomile[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 (Recipe 6/22): White Tea Leaf, Hibiscus[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 10/19).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 10/20).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 6/22).[0m
-[0;92mEnthusiast 12 (Recipe 9/16): Green Tea Leaf, Oolong, Chamomile, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 (Recipe 8/17): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 4 (Recipe 10/19): White Tea Leaf, Puffed Rice[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 9/16).[0m
-[0;92mEnthusiast 18 (Recipe 10/18): Green Tea Leaf, Oolong, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 8/17).[0m
-[0;92mEnthusiast 5 (Recipe 10/15): White Tea Leaf, Oolong, Chamomile[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 10/18).[0m
+[0;92mEnthusiast 3 (Recipe 15/21): White Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 15/21).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 14 (Recipe 13/18): Oolong, Hibiscus[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 11/17).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 13/18).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 11/19).[0m
+[0;92mEnthusiast 13 (Recipe 10/21): Green Tea Leaf, Chamomile, Spice[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 10/21).[0m
+[0;92mEnthusiast 5 (Recipe 11/23): White Tea Leaf, Oolong, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 10/15).[0m
-[0;92mEnthusiast 17 (Recipe 10/20): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;92mEnthusiast 6 (Recipe 10/20): Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 (Recipe 10/21): White Tea Leaf, Chamomile, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 18 (Recipe 11/18): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 7 (Recipe 11/24): White Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 10/19).[0m
-[0;92mEnthusiast 11 (Recipe 8/18): White Tea Leaf, Green Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 11/19).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 14/17).[0m
+[0;92mEnthusiast 8 (Recipe 12/15): Green Tea Leaf, Puffed Rice[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 1 (Recipe 12/17): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 16 (Recipe 12/19): Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 12/19).[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 11/23).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 (Recipe 14/19): White Tea Leaf, Oolong, Chamomile, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 12/17).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 7 (Recipe 11/24): Oolong, Hibiscus[0m
+[0;92mEnthusiast 3 (Recipe 16/21): Oolong, Chamomile, Spice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 11 (Recipe 10/16): White Tea Leaf, Peppermint Oil, Hibiscus, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 11/24).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 8 (Recipe 8/19): Oolong, Peppermint Oil, Dried Berries[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 8/18).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 13 (Recipe 8/23): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
+[0;92mEnthusiast 2 (Recipe 12/21): Green Tea Leaf, Peppermint Oil, Hibiscus, Dried Berries[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;92mEnthusiast 16 (Recipe 13/19): White Tea Leaf, Oolong, Peppermint Oil[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 13/19).[0m
+[0;92mEnthusiast 12 (Recipe 12/19): White Tea Leaf, Hibiscus, Puffed Rice, Dried Berries[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 8/19).[0m
-[0;92mEnthusiast 14 (Recipe 8/22): Green Tea Leaf, Hibiscus[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 8/23).[0m
-[0;92mEnthusiast 15 (Recipe 11/20): White Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 12/15).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 3 (Recipe 11/17): Green Tea Leaf, Chamomile, Peppermint Oil[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 11/18).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 10/16).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 14/19).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 11/20).[0m
-[0;92mEnthusiast 2 (Recipe 11/19): White Tea Leaf, Green Tea Leaf, Chamomile[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 11/19).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 8/22).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 10/20).[0m
+[0;92mEnthusiast 17 (Recipe 11/22): Oolong, Hibiscus, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 7 (Recipe 12/24): White Tea Leaf, Green Tea Leaf, Puffed Rice, Spice, Dried Berries[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 12/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 (Recipe 14/20): White Tea Leaf, Oolong, Hibiscus, Dried Berries[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 16/21).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 14/20).[0m
+[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 16/16).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 12/19).[0m
+[0;92mEnthusiast 6 (Recipe 12/19): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 12/19).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 10/20).[0m
-[0;92mEnthusiast 16 (Recipe 11/22): Oolong, Chamomile, Puffed Rice, Spice, Dried Berries[0m
-[0;92mEnthusiast 1 (Recipe 7/22): White Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 5 (Recipe 11/15): Green Tea Leaf, Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 7/22).[0m
-[0;92mEnthusiast 7 (Recipe 12/24): White Tea Leaf, Chamomile, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 14/21).[0m
+[0;92mEnthusiast 12 (Recipe 13/19): Green Tea Leaf, Chamomile, Puffed Rice[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 11/15).[0m
-[0;92mEnthusiast 9 (Recipe 9/17): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 12 (Recipe 10/16): White Tea Leaf, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 10/21).[0m
-[0;92mEnthusiast 13 (Recipe 9/23): Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 1 (Recipe 8/22): White Tea Leaf, Spice[0m
-[0;92mEnthusiast 6 (Recipe 11/20): Green Tea Leaf, Peppermint Oil, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 (Recipe 12/20): Oolong, Hibiscus[0m
-[0;92mEnthusiast 11 (Recipe 9/18): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;92mEnthusiast 17 (Recipe 11/20): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 9/17).[0m
-[0;92mEnthusiast 2 (Recipe 12/19): Oolong, Chamomile, Hibiscus, Puffed Rice, Spice[0m
-[0;92mEnthusiast 4 (Recipe 11/19): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Hibiscus[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 8/22).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 12/20).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 9/18).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 (Recipe 9/22): Oolong, Spice[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 10/16).[0m
-[0;92mEnthusiast 18 (Recipe 12/18): Green Tea Leaf, Chamomile, Peppermint Oil[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 12/19).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 14 (Recipe 9/22): White Tea Leaf, Hibiscus[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 9/22).[0m
-[0;92mEnthusiast 2 (Recipe 13/19): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 12/18).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 9 (Recipe 10/17): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
+[0;92mEnthusiast 14 (Recipe 14/18): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 13/19).[0m
+[0;92mEnthusiast 3 (Recipe 17/21): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 4 (Recipe 15/20): White Tea Leaf, Oolong, Hibiscus[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 11/22).[0m
+[0;92mEnthusiast 9 (Recipe 15/19): Green Tea Leaf, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 14/18).[0m
+[0;92mEnthusiast 5 (Recipe 12/23): White Tea Leaf, Chamomile, Puffed Rice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 (Recipe 11/21): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 12/24).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 18 (Recipe 15/17): White Tea Leaf, Oolong, Hibiscus[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 15/17).[0m
+[0;92mEnthusiast 1 (Recipe 13/17): Green Tea Leaf, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 15/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 9/22).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 11/20).[0m
-[0;92mEnthusiast 10 (Recipe 11/21): White Tea Leaf, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 8 (Recipe 9/19): White Tea Leaf, Oolong, Puffed Rice[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 9/19).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 16 (Recipe 14/19): White Tea Leaf, Oolong, Spice[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 15/19).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 14/19).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 9/23).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 11/17).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 5 (Recipe 12/15): White Tea Leaf, Puffed Rice, Spice[0m
-[0;92mEnthusiast 1 (Recipe 10/22): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 11/20).[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 10/17).[0m
-[0;92mEnthusiast 6 (Recipe 12/20): White Tea Leaf, Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 10/22).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 12/15).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 14 (Recipe 10/22): White Tea Leaf, Oolong, Peppermint Oil[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 11/21).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 11/22).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 13/19).[0m
-[0;92mEnthusiast 11 (Recipe 10/18): White Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 15 (Recipe 13/20): White Tea Leaf, Chamomile, Puffed Rice, Spice[0m
-[0;92mEnthusiast 18 (Recipe 13/18): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Spice[0m
-[0;92mEnthusiast 12 (Recipe 11/16): Oolong, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 10/22).[0m
-[0;92mEnthusiast 7 (Recipe 13/24): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 11/19).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 10/18).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 13/20).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 8 (Recipe 10/19): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Dried Berries[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 10/19).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 13/18).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 11/16).[0m
-[0;92mEnthusiast 14 (Recipe 11/22): Green Tea Leaf, Oolong, Chamomile, Spice, Dried Berries[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 12/20).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 (Recipe 12/22): Green Tea Leaf, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 (Recipe 13/21): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
+[0;92mEnthusiast 7 (Recipe 13/24): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 13/24).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 18 (Recipe 14/18): Green Tea Leaf, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 12/22).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 11/22).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 14/18).[0m
-[0;92mEnthusiast 13 (Recipe 10/23): White Tea Leaf, Peppermint Oil, Puffed Rice, Spice[0m
-[0;92mEnthusiast 17 (Recipe 12/20): Oolong, Chamomile, Dried Berries[0m
-[0;92mEnthusiast 4 (Recipe 12/19): Green Tea Leaf, Oolong, Dried Berries[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 3 (Recipe 12/17): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Spice[0m
-[0;92mEnthusiast 1 (Recipe 11/22): Green Tea Leaf, Chamomile, Peppermint Oil, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 12/23).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 17/21).[0m
+[0;92mEnthusiast 6 (Recipe 13/19): White Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 8 (Recipe 13/15): Green Tea Leaf, Oolong, Hibiscus, Puffed Rice, Spice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 12/20).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 11/22).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 10/23).[0m
-[0;92mEnthusiast 7 (Recipe 14/24): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 12/19).[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 12/17).[0m
-[0;92mEnthusiast 15 (Recipe 14/20): White Tea Leaf, Hibiscus[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 (Recipe 12/22): Green Tea Leaf, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 12 (Recipe 14/19): Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 15 (Recipe 15/21): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 17 (Recipe 12/22): Green Tea Leaf, Oolong, Peppermint Oil, Spice[0m
+[0;92mEnthusiast 7 (Recipe 14/24): Oolong, Peppermint Oil, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 12/22).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 11/21).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 14/24).[0m
-[0;92mEnthusiast 5 (Recipe 13/15): White Tea Leaf, Oolong, Chamomile, Spice[0m
-[0;92mEnthusiast 2 (Recipe 14/19): Oolong, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 6 (Recipe 13/20): White Tea Leaf, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 10 (Recipe 12/21): Green Tea Leaf, Chamomile, Peppermint Oil[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 14/19).[0m
+[0;92mEnthusiast 11 (Recipe 11/16): White Tea Leaf, Oolong, Hibiscus, Spice[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 14/20).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 (Recipe 11/17): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 13/19).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 14/19).[0m
-[0;92mEnthusiast 16 (Recipe 13/22): Green Tea Leaf, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 13/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 13/15).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 12/22).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 13/22).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 12/21).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 13/15).[0m
-[0;92mEnthusiast 4 (Recipe 13/19): White Tea Leaf, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 11/17).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 8 (Recipe 11/19): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 13/21).[0m
+[0;92mEnthusiast 14 (Recipe 15/18): Oolong, Hibiscus, Spice, Dried Berries[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 12 (Recipe 12/16): White Tea Leaf, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 13/19).[0m
-[0;92mEnthusiast 11 (Recipe 11/18): White Tea Leaf, Oolong, Spice[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 11/18).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 15/21).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 13/17).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 5 (Recipe 13/23): White Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 7 (Recipe 15/24): Green Tea Leaf, Chamomile, Puffed Rice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 12/16).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 11/19).[0m
-[0;92mEnthusiast 18 (Recipe 15/18): Oolong, Puffed Rice[0m
-[0;92mEnthusiast 9 (Recipe 12/17): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 12 (Recipe 13/16): Green Tea Leaf, Chamomile, Hibiscus, Spice[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 15/18).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 (Recipe 13/20): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Puffed Rice, Spice[0m
-[0;92mEnthusiast 6 (Recipe 14/20): Green Tea Leaf, Hibiscus[0m
-[0;92mEnthusiast 16 (Recipe 14/22): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 14 (Recipe 12/22): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Dried Berries[0m
-[0;92mEnthusiast 3 (Recipe 13/17): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 12/17).[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 18 (Recipe 16/18): Oolong, Chamomile, Hibiscus, Spice, Dried Berries[0m
-[0;92mEnthusiast 15 (Recipe 15/20): White Tea Leaf, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
-[0;92mEnthusiast 5 (Recipe 14/15): Oolong, Puffed Rice[0m
-[0;92mEnthusiast 8 (Recipe 12/19): White Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 14/15).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 2 (Recipe 15/19): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 16/18).[0m
-[0;92mEnthusiast 13 (Recipe 11/23): Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
-[0;92mEnthusiast 7 (Recipe 15/24): White Tea Leaf, Oolong, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 13/17).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 13/16).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 12/19).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 15/18).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 15/24).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 12 (Recipe 15/19): White Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 13/20).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 11/16).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 13/23).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 15/19).[0m
+[0;92mEnthusiast 17 (Recipe 13/22): Green Tea Leaf, Oolong, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 13 (Recipe 12/21): White Tea Leaf, Green Tea Leaf, Chamomile[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 12/21).[0m
+[0;92mEnthusiast 9 (Recipe 16/19): Oolong, Chamomile, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 16/19).[0m
+[0;92mEnthusiast 4 (Recipe 16/20): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
+[0;92mEnthusiast 8 (Recipe 14/15): Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice[0m
+[0;92mEnthusiast 1 (Recipe 14/17): White Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 9 (Recipe 17/19): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Dried Berries[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 14/20).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 15/19).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 11/23).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 15/20).[0m
-[0;92mEnthusiast 9 (Recipe 13/17): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus[0m
-[0;92mEnthusiast 10 (Recipe 13/21): Oolong, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 4 (Recipe 14/19): White Tea Leaf, Oolong, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 13/22).[0m
+[0;92mEnthusiast 18 (Recipe 16/17): Green Tea Leaf, Spice, Dried Berries[0m
+[0;92mEnthusiast 16 (Recipe 15/19): Oolong, Peppermint Oil, Spice, Dried Berries[0m
+[0;92mEnthusiast 6 (Recipe 14/19): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 (Recipe 13/21): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 13/21).[0m
+[0;92mEnthusiast 3 (Recipe 18/21): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 11 (Recipe 12/16): White Tea Leaf, Oolong, Puffed Rice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 (Recipe 17/18): White Tea Leaf, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 13/17).[0m
-[0;92mEnthusiast 1 (Recipe 13/22): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 13/21).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 12/22).[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 16/17).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 17/19).[0m
+[0;92mEnthusiast 14 (Recipe 16/18): Green Tea Leaf, Oolong, Chamomile, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 16/18).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 18/21).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 14/19).[0m
-[0;92mEnthusiast 8 (Recipe 13/19): White Tea Leaf, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 11 (Recipe 12/18): Oolong, Puffed Rice[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 16/20).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 14/19).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;92mEnthusiast 7 (Recipe 16/24): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 15/19).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 14/22).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 3 (Recipe 14/17): Oolong, Chamomile[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 14/17).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 (Recipe 16/20): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Dried Berries[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 12/18).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 17/18).[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 14/17).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 14 (Recipe 13/22): Oolong, Hibiscus[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 13/19).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 13/22).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 12 (Recipe 14/16): Oolong, Chamomile, Hibiscus, Spice, Dried Berries[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 14/16).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 13/22).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 16/20).[0m
-[0;92mEnthusiast 5 (Recipe 15/15): Oolong, Chamomile, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 15/15).[0m
-[0;92mEnthusiast 15 (Recipe 17/20): White Tea Leaf, Oolong, Chamomile, Puffed Rice[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 6 (Recipe 15/20): White Tea Leaf, Green Tea Leaf, Puffed Rice, Spice, Dried Berries[0m
-[0;92mEnthusiast 2 (Recipe 16/19): Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 17/20).[0m
-[0;92mEnthusiast 10 (Recipe 14/21): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 (Recipe 14/20): Green Tea Leaf, Chamomile, Puffed Rice[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 8 (Recipe 14/19): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice[0m
-[0;92mEnthusiast 7 (Recipe 16/24): Green Tea Leaf, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 16/19).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 13 (Recipe 12/23): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 14/21).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 14/19).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 15/20).[0m
-[0;92mEnthusiast 3 (Recipe 15/17): Oolong, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 (Recipe 18/20): White Tea Leaf, Chamomile, Puffed Rice, Spice[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 9 (Recipe 14/17): White Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 14/17).[0m
-[0;92mEnthusiast 4 (Recipe 15/19): Oolong, Hibiscus, Spice, Dried Berries[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 16/24).[0m
-[0;92mEnthusiast 16 (Recipe 15/22): Green Tea Leaf, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 14/15).[0m
+[0;92mEnthusiast 2 (Recipe 14/21): Oolong, Chamomile, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 (Recipe 14/21): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Spice[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 14/21).[0m
+[0;92mEnthusiast 4 (Recipe 17/20): Green Tea Leaf, Hibiscus, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 5 (Recipe 14/23): White Tea Leaf, Oolong, Chamomile[0m
+[0;92mEnthusiast 15 (Recipe 16/21): White Tea Leaf, Green Tea Leaf, Peppermint Oil[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 12 (Recipe 16/19): White Tea Leaf, Puffed Rice, Spice, Dried Berries[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 14/20).[0m
-[0;92mEnthusiast 11 (Recipe 13/18): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;92mEnthusiast 1 (Recipe 14/22): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
-[0;92mEnthusiast 18 (Recipe 18/18): Oolong, Chamomile, Dried Berries[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 14/21).[0m
+[0;92mEnthusiast 9 (Recipe 18/19): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;92mEnthusiast 16 (Recipe 16/19): Green Tea Leaf, Oolong, Peppermint Oil[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 16/19).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 14/23).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 17/20).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 16/21).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 13/18).[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 18/19).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 15/22).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 16/19).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 18/20).[0m
-[0;92mEnthusiast 12 (Recipe 15/16): Green Tea Leaf, Chamomile[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 15/17).[0m
-[0;92mEnthusiast 14 (Recipe 14/22): Green Tea Leaf, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 6 (Recipe 16/20): White Tea Leaf, Oolong, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 (Recipe 16/22): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 15/16).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 15/19).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 12/16).[0m
+[0;92mEnthusiast 17 (Recipe 14/22): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 14 (Recipe 17/18): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 17/18).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 3 (Recipe 19/21): White Tea Leaf, Chamomile, Spice, Dried Berries[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 14/22).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 18 (Recipe 17/17): White Tea Leaf, Peppermint Oil, Puffed Rice[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 18/18).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 14/22).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 12/23).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 19/21).[0m
+[0;92mEnthusiast 18 prepared and is drinking tea (Recipe 17/17).[0m
+[0;92mEnthusiast 3 (Recipe 20/21): Green Tea Leaf, Hibiscus, Spice[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 16 (Recipe 17/19): White Tea Leaf, Hibiscus[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 17/19).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 20/21).[0m
+[0;92mEnthusiast 1 (Recipe 15/17): White Tea Leaf, Oolong, Chamomile[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 15/17).[0m
+[0;92mEnthusiast 8 (Recipe 15/15): Green Tea Leaf, Oolong, Peppermint Oil[0m
+[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 15/15).[0m
+[0;92mEnthusiast 6 (Recipe 15/19): White Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 1 (Recipe 16/17): White Tea Leaf, Chamomile, Hibiscus[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 16/17).[0m
+[0;92mEnthusiast 11 (Recipe 13/16): White Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 16 (Recipe 18/19): Green Tea Leaf, Spice[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 18/19).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 15 (Recipe 19/20): White Tea Leaf, Chamomile, Peppermint Oil[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 16/20).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 2 (Recipe 17/19): White Tea Leaf, Green Tea Leaf, Chamomile[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 14/22).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 19/20).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 15/19).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 17/19).[0m
-[0;92mEnthusiast 8 (Recipe 15/19): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
-[0;92mEnthusiast 3 (Recipe 16/17): Green Tea Leaf, Oolong, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 10 (Recipe 15/21): Green Tea Leaf, Peppermint Oil, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 7 (Recipe 17/24): White Tea Leaf, Chamomile, Spice[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 16/22).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 15/19).[0m
-[0;92mEnthusiast 17 (Recipe 15/20): White Tea Leaf, Oolong, Peppermint Oil[0m
-[0;92mEnthusiast 1 (Recipe 15/22): White Tea Leaf, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 9 (Recipe 19/19): Oolong, Puffed Rice, Spice[0m
+[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 19/19).[0m
+[0;92mEnthusiast 7 (Recipe 17/24): Green Tea Leaf, Oolong, Chamomile[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 13/16).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 17/24).[0m
-[0;92mEnthusiast 13 (Recipe 13/23): White Tea Leaf, Oolong, Chamomile[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 13/23).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 9 (Recipe 15/17): White Tea Leaf, Oolong, Puffed Rice[0m
-[0;92mEnthusiast 16 (Recipe 17/22): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 15/21).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 (Recipe 16/19): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 14 (Recipe 18/18): White Tea Leaf, Green Tea Leaf, Chamomile[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 2 (Recipe 15/21): Green Tea Leaf, Oolong, Hibiscus[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 15/21).[0m
+[0;92mEnthusiast 4 (Recipe 18/20): White Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 18/18).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 18/20).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 2 (Recipe 16/21): Oolong, Puffed Rice[0m
+[0;92mEnthusiast 13 (Recipe 15/21): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 15/21).[0m
+[0;92mEnthusiast 5 (Recipe 15/23): White Tea Leaf, Chamomile, Spice[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 15/23).[0m
+[0;92mEnthusiast 3 (Recipe 21/21): Oolong, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 2 (Recipe 18/19): Oolong, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
-[0;92mEnthusiast 12 (Recipe 16/16): White Tea Leaf, Oolong, Chamomile, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 21/21).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 (Recipe 14/18): White Tea Leaf, Peppermint Oil, Dried Berries[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 15/17).[0m
-[0;92mEnthusiast 14 (Recipe 15/22): Oolong, Dried Berries[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 15/20).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 7 (Recipe 18/24): White Tea Leaf, Peppermint Oil, Puffed Rice[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 16/21).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 16/19).[0m
+[0;92mEnthusiast 17 (Recipe 15/22): White Tea Leaf, Peppermint Oil, Hibiscus, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 15/22).[0m
+[0;92mEnthusiast 15 (Recipe 17/21): White Tea Leaf, Oolong, Chamomile[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 17/21).[0m
+[0;92mEnthusiast 4 (Recipe 19/20): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 19/20).[0m
+[0;92mEnthusiast 1 (Recipe 17/17): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice[0m
+[0;92mEnthusiast 12 (Recipe 17/19): Oolong, Chamomile, Hibiscus, Spice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 17/17).[0m
+[0;92mEnthusiast 15 (Recipe 18/21): Green Tea Leaf, Oolong, Puffed Rice[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 2 (Recipe 17/21): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Dried Berries[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 17/21).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 18/21).[0m
+[0;92mEnthusiast 11 (Recipe 14/16): White Tea Leaf, Oolong, Chamomile, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 14/16).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 17/19).[0m
+[0;92mEnthusiast 17 (Recipe 16/22): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 16 (Recipe 19/19): White Tea Leaf, Green Tea Leaf, Hibiscus, Spice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 (Recipe 17/19): Oolong, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 17/19).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 (Recipe 16/23): White Tea Leaf, Peppermint Oil, Hibiscus[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 16/22).[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 11 (Recipe 15/16): White Tea Leaf, Oolong, Spice[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 16/23).[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 7 (Recipe 18/24): White Tea Leaf, Green Tea Leaf, Chamomile, Spice[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 18/24).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 15/22).[0m
-[0;92mEnthusiast 10 (Recipe 16/21): White Tea Leaf, Oolong, Dried Berries[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 16/21).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 16/16).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 19/19).[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 15/16).[0m
+[0;92mEnthusiast 12 (Recipe 18/19): Oolong, Chamomile, Peppermint Oil, Puffed Rice, Spice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 15/22).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 18/19).[0m
+[0;92mEnthusiast 13 (Recipe 16/21): Green Tea Leaf, Puffed Rice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 17/22).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 14/18).[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 16/17).[0m
-[0;92mEnthusiast 8 (Recipe 16/19): White Tea Leaf, Peppermint Oil, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 16/21).[0m
+[0;92mEnthusiast 12 (Recipe 19/19): White Tea Leaf, Chamomile[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;92mEnthusiast 13 (Recipe 17/21): White Tea Leaf, Puffed Rice[0m
+[0;92mEnthusiast 12 prepared and is drinking tea (Recipe 19/19).[0m
+[0;92mEnthusiast 15 (Recipe 19/21): White Tea Leaf, Green Tea Leaf, Chamomile[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 4 (Recipe 16/19): White Tea Leaf, Hibiscus[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 16/19).[0m
-[0;92mEnthusiast 1 (Recipe 16/22): Oolong, Hibiscus, Dried Berries[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 16 (Recipe 18/22): Oolong, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 16/22).[0m
-[0;92mEnthusiast 6 (Recipe 17/20): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;92mEnthusiast 3 (Recipe 17/17): Oolong, Chamomile, Hibiscus, Dried Berries[0m
-[0;92mEnthusiast 15 (Recipe 20/20): Green Tea Leaf, Oolong, Dried Berries[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 16/19).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 18/19).[0m
-[0;92mEnthusiast 11 (Recipe 15/18): White Tea Leaf, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 3 prepared and is drinking tea (Recipe 17/17).[0m
-[0;92mEnthusiast 13 (Recipe 14/23): Oolong, Peppermint Oil, Hibiscus[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 (Recipe 17/21): Green Tea Leaf, Peppermint Oil[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 17/21).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 7 (Recipe 19/24): White Tea Leaf, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 9 (Recipe 16/17): Oolong, Chamomile, Peppermint Oil, Hibiscus[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 14 (Recipe 16/22): Green Tea Leaf, Peppermint Oil, Puffed Rice, Spice[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 (Recipe 16/20): White Tea Leaf, Green Tea Leaf, Chamomile, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 2 (Recipe 19/19): White Tea Leaf, Green Tea Leaf, Hibiscus, Puffed Rice[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 14/23).[0m
-[0;92mEnthusiast 1 (Recipe 17/22): Green Tea Leaf, Peppermint Oil[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 18/22).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 20/20).[0m
-[0;92mEnthusiast 4 (Recipe 17/19): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 13 (Recipe 15/23): White Tea Leaf, Oolong, Peppermint Oil, Dried Berries[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 17/22).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 2 (Recipe 18/21): Green Tea Leaf, Oolong, Peppermint Oil[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 19/21).[0m
+[0;92mEnthusiast 4 (Recipe 20/20): Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 20/20).[0m
+[0;92mEnthusiast 6 (Recipe 18/19): Green Tea Leaf, Oolong, Chamomile, Hibiscus[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 18/21).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 17/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 18/19).[0m
+[0;92mEnthusiast 17 (Recipe 17/22): White Tea Leaf, Oolong, Peppermint Oil, Spice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 17/22).[0m
+[0;92mEnthusiast 7 (Recipe 19/24): White Tea Leaf, Oolong, Spice[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 19/24).[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;92mEnthusiast 6 (Recipe 19/19): White Tea Leaf, Green Tea Leaf, Hibiscus[0m
+[0;92mEnthusiast 11 (Recipe 16/16): White Tea Leaf, Chamomile, Spice[0m
+[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 16/16).[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 19/19).[0m
+[0;92mEnthusiast 15 (Recipe 20/21): White Tea Leaf, Oolong, Chamomile, Puffed Rice, Spice[0m
+[0;92mEnthusiast 2 (Recipe 19/21): Oolong, Chamomile, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 5 (Recipe 17/23): White Tea Leaf, Oolong, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 19/19).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 16/17).[0m
-[0;92mEnthusiast 7 (Recipe 20/24): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 16 (Recipe 19/22): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Spice[0m
-[0;92mEnthusiast 8 (Recipe 17/19): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 17/23).[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 19/21).[0m
+[0;92mEnthusiast 13 (Recipe 18/21): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 15/18).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 17/20).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 20/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 17 (Recipe 18/22): Oolong, Peppermint Oil, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 19/22).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 16/20).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 15/23).[0m
-[0;92mEnthusiast 10 (Recipe 18/21): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 17/19).[0m
-[0;92mEnthusiast 9 (Recipe 17/17): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 16/22).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 9 prepared and is drinking tea (Recipe 17/17).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 18/21).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 6 (Recipe 18/20): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 17/19).[0m
-[0;92mEnthusiast 17 (Recipe 17/20): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 11 (Recipe 16/18): White Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 18/21).[0m
+[0;92mEnthusiast 5 (Recipe 18/23): White Tea Leaf, Green Tea Leaf, Hibiscus[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 18/22).[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 18/23).[0m
+[0;92mEnthusiast 7 (Recipe 20/24): White Tea Leaf, Green Tea Leaf, Chamomile[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 20/24).[0m
+[0;92mEnthusiast 2 (Recipe 20/21): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 5 (Recipe 19/23): Oolong, Hibiscus[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 16/18).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 (Recipe 18/22): Green Tea Leaf, Oolong, Chamomile, Puffed Rice, Dried Berries[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 20/21).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 19/23).[0m
+[0;92mEnthusiast 2 (Recipe 21/21): White Tea Leaf, Green Tea Leaf, Peppermint Oil, Spice, Dried Berries[0m
+[0;92mEnthusiast 2 prepared and is drinking tea (Recipe 21/21).[0m
+[0;92mEnthusiast 15 (Recipe 21/21): Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 15 prepared and is drinking tea (Recipe 21/21).[0m
+[0;92mEnthusiast 13 (Recipe 19/21): Green Tea Leaf, Hibiscus[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 19/21).[0m
+[0;92mEnthusiast 17 (Recipe 19/22): Green Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Spice[0m
+[0;31mSupplier 5 (Peppermint Oil) added 10 pouches to the table (Total: 10).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 (Recipe 20/22): Green Tea Leaf, Peppermint Oil, Spice[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 18/22).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 17/20).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 20/22).[0m
-[0;92mEnthusiast 17 (Recipe 18/20): White Tea Leaf, Oolong, Chamomile, Peppermint Oil, Spice, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 18/20).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 7 (Recipe 21/24): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Spice[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 18/20).[0m
-[0;92mEnthusiast 13 (Recipe 16/23): Green Tea Leaf, Oolong, Chamomile, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 11 (Recipe 17/18): Oolong, Peppermint Oil, Puffed Rice, Spice[0m
-[0;92mEnthusiast 8 (Recipe 18/19): White Tea Leaf, Peppermint Oil, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 19/22).[0m
+[0;92mEnthusiast 5 (Recipe 20/23): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Spice[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 20/23).[0m
+[0;92mEnthusiast 5 (Recipe 21/23): Green Tea Leaf, Peppermint Oil[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 21/23).[0m
+[0;92mEnthusiast 7 (Recipe 21/24): White Tea Leaf, Oolong, Dried Berries[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 21/24).[0m
-[0;92mEnthusiast 14 (Recipe 17/22): White Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
+[0;92mEnthusiast 7 (Recipe 22/24): Green Tea Leaf, Oolong, Chamomile, Puffed Rice, Dried Berries[0m
+[0;31mSupplier 2 (Green Tea Leaf) added 9 pouches to the table (Total: 9).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 18/19).[0m
-[0;92mEnthusiast 7 (Recipe 22/24): Green Tea Leaf, Oolong, Chamomile, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 9 (Dried Berries) added 9 pouches to the table (Total: 9).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 22/24).[0m
+[0;92mEnthusiast 13 (Recipe 20/21): Green Tea Leaf, Oolong, Spice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 20/21).[0m
+[0;92mEnthusiast 13 (Recipe 21/21): Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 21/21).[0m
+[0;92mEnthusiast 17 (Recipe 20/22): White Tea Leaf, Puffed Rice, Dried Berries[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 8 (Recipe 19/19): White Tea Leaf, Green Tea Leaf, Hibiscus[0m
-[0;92mEnthusiast 4 (Recipe 18/19): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Dried Berries[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 16/23).[0m
-[0;92mEnthusiast 8 prepared and is drinking tea (Recipe 19/19).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 16 (Recipe 21/22): White Tea Leaf, Oolong, Spice[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 21/22).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 18/19).[0m
-[0;92mEnthusiast 17 (Recipe 19/20): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 17/22).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 (Recipe 17/23): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 10 (Recipe 19/21): Green Tea Leaf, Peppermint Oil, Hibiscus[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 17/18).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 19/20).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 7 (Recipe 23/24): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 19/21).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 4 (Recipe 19/19): White Tea Leaf, Green Tea Leaf, Dried Berries[0m
-[0;92mEnthusiast 1 (Recipe 19/22): White Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 17/23).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 4 prepared and is drinking tea (Recipe 19/19).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 20/22).[0m
+[0;92mEnthusiast 5 (Recipe 22/23): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 22/23).[0m
+[0;92mEnthusiast 7 (Recipe 23/24): Oolong, Spice[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 23/24).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 19/22).[0m
-[0;92mEnthusiast 6 (Recipe 19/20): Green Tea Leaf, Oolong, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 11 (Recipe 18/18): White Tea Leaf, Oolong, Puffed Rice, Spice[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 19/20).[0m
+[0;92mEnthusiast 17 (Recipe 21/22): White Tea Leaf, Chamomile, Hibiscus, Spice, Dried Berries[0m
+[0;31mSupplier 1 (White Tea Leaf) added 8 pouches to the table (Total: 8).[0m
+[0;31mSupplier 4 (Chamomile) added 7 pouches to the table (Total: 7).[0m
+[0;31mSupplier 6 (Hibiscus) added 1 pouches to the table (Total: 1).[0m
+[0;31mSupplier 8 (Spice) added 6 pouches to the table (Total: 6).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 21/22).[0m
+[0;92mEnthusiast 5 (Recipe 23/23): Green Tea Leaf, Oolong, Peppermint Oil, Puffed Rice, Spice[0m
+[0;31mSupplier 3 (Oolong) added 2 pouches to the table (Total: 2).[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 (Recipe 20/22): White Tea Leaf, Green Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 11 prepared and is drinking tea (Recipe 18/18).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 20/22).[0m
-[0;92mEnthusiast 7 (Recipe 24/24): Green Tea Leaf, Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 5 prepared and is drinking tea (Recipe 23/23).[0m
+[0;92mEnthusiast 7 (Recipe 24/24): White Tea Leaf, Green Tea Leaf, Puffed Rice, Spice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
 [0;92mEnthusiast 7 prepared and is drinking tea (Recipe 24/24).[0m
-[0;92mEnthusiast 16 (Recipe 22/22): Oolong, Peppermint Oil, Spice[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 10 (Recipe 20/21): White Tea Leaf, Green Tea Leaf, Chamomile, Hibiscus, Puffed Rice[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;92mEnthusiast 13 (Recipe 18/23): Oolong, Hibiscus[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 18/23).[0m
-[0;92mEnthusiast 16 prepared and is drinking tea (Recipe 22/22).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
+[0;92mEnthusiast 17 (Recipe 22/22): White Tea Leaf, Green Tea Leaf, Chamomile, Peppermint Oil, Puffed Rice[0m
 [0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 20/21).[0m
-[0;92mEnthusiast 14 (Recipe 18/22): White Tea Leaf, Green Tea Leaf, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 18/22).[0m
-[0;92mEnthusiast 17 (Recipe 20/20): White Tea Leaf, Hibiscus, Puffed Rice, Spice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 20/20).[0m
-[0;92mEnthusiast 6 (Recipe 20/20): White Tea Leaf, Green Tea Leaf, Spice[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 6 prepared and is drinking tea (Recipe 20/20).[0m
-[0;92mEnthusiast 10 (Recipe 21/21): White Tea Leaf, Oolong, Hibiscus, Puffed Rice, Spice, Dried Berries[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 10 prepared and is drinking tea (Recipe 21/21).[0m
-[0;92mEnthusiast 1 (Recipe 21/22): White Tea Leaf, Chamomile, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 21/22).[0m
-[0;92mEnthusiast 13 (Recipe 19/23): White Tea Leaf, Oolong, Chamomile, Hibiscus, Spice, Dried Berries[0m
-[0;31mSupplier 3 (Oolong) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 19/23).[0m
-[0;92mEnthusiast 14 (Recipe 19/22): White Tea Leaf, Oolong, Peppermint Oil, Dried Berries[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 19/22).[0m
-[0;92mEnthusiast 1 (Recipe 22/22): Green Tea Leaf, Oolong, Chamomile, Hibiscus[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 4 (Chamomile) added 5 pouches to the table (Total: 5).[0m
-[0;31mSupplier 6 (Hibiscus) added 5 pouches to the table (Total: 5).[0m
-[0;92mEnthusiast 1 prepared and is drinking tea (Recipe 22/22).[0m
-[0;92mEnthusiast 13 (Recipe 20/23): White Tea Leaf, Green Tea Leaf, Chamomile, Spice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 20/23).[0m
-[0;92mEnthusiast 14 (Recipe 20/22): White Tea Leaf, Green Tea Leaf, Puffed Rice[0m
-[0;31mSupplier 1 (White Tea Leaf) added 9 pouches to the table (Total: 9).[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 (Recipe 21/23): Oolong, Peppermint Oil, Hibiscus, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 9 (Dried Berries) added 3 pouches to the table (Total: 3).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 21/23).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 20/22).[0m
-[0;92mEnthusiast 13 (Recipe 22/23): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil, Puffed Rice, Dried Berries[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 14 (Recipe 21/22): Oolong, Chamomile, Puffed Rice, Spice[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 22/23).[0m
-[0;31mSupplier 7 (Puffed Rice) added 1 pouches to the table (Total: 1).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 21/22).[0m
-[0;92mEnthusiast 14 (Recipe 22/22): White Tea Leaf, Oolong, Spice[0m
-[0;31mSupplier 8 (Spice) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 14 prepared and is drinking tea (Recipe 22/22).[0m
-[0;92mEnthusiast 13 (Recipe 23/23): Green Tea Leaf, Oolong, Chamomile, Peppermint Oil[0m
-[0;31mSupplier 2 (Green Tea Leaf) added 1 pouches to the table (Total: 1).[0m
-[0;31mSupplier 5 (Peppermint Oil) added 2 pouches to the table (Total: 2).[0m
-[0;92mEnthusiast 13 prepared and is drinking tea (Recipe 23/23).[0m
+[0;92mEnthusiast 17 prepared and is drinking tea (Recipe 22/22).[0m
 
 All tea enthusiasts are done!
